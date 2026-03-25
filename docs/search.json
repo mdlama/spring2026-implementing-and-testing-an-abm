@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#chapter-4-implementing-an-abm---learning-objectives",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#chapter-4-implementing-an-abm---learning-objectives",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "Chapter 4: Implementing an ABM - Learning Objectives",
+    "text": "Chapter 4: Implementing an ABM - Learning Objectives\n\nBe able to translate a model from its written description in ODD format into NetLogo code.\nBe able to define global, turtle, and patch variables.\nBecome familiar with NetLogo’s most important primitives, such as ask, set, let, create-turtles, ifelse, and one-of.\nStart learning good programming practices, such as making very small changes and constantly checking them, and writing comments in your code.\nProduce your own software for the Butterfly model described in chapter 3."
+  },
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#implementing-an-abm---tips-tricks",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#implementing-an-abm---tips-tricks",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "Implementing an ABM - Tips & Tricks",
+    "text": "Implementing an ABM - Tips & Tricks\n\nProgram the overall structure of a model first, before starting any of the details.\n\n\n\nBefore adding each new element, conduct some basic tests of the existing code and save the file.\nFor the love of all things made of chocolate, indentation and organization is your friend!"
+  },
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#netlogo-brainteaser",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#netlogo-brainteaser",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "NetLogo Brainteaser",
+    "text": "NetLogo Brainteaser\n\n\nDiscuss: When you click the new setup button, why does NetLogo seem to color the patches in spots all over the View, instead of simply starting at the top and working down?\n\n\n\n\n\nAnswer: NetLogo always, by default, goes through turtles and patches in random order. This is an attempt to remove a possible confounding process - agent ordering. This is an example of asynchronous updating."
+  },
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "Code Commenting",
+    "text": "Code Commenting\nThis is the programmers “Do as I say and not as I do!” Think of commenting as taking notes in your learning.\n\n“Comments are needed to make code easier for others to understand, but they are also very useful to ourselves: after a few days or weeks go by, you might not remember why you wrote some part of your program as you did instead of in some other way.”"
+  },
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting---what-do-i-comment",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting---what-do-i-comment",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "Code Commenting - What do I comment?",
+    "text": "Code Commenting - What do I comment?\n\nBriefly describe each procedure (section) or nontrivial piece of code (paragraphs).\nExplain meaning of variables (Pull from ODD if possible)\nDocument context of each procedure (specific to ABMs - turtle, patch?)\nLabel ending of procedures and sometimes if or ifelse statements (i.e. after closing using ] character)\nUse ;----------- to separate procedures in long programs.\nComment pieces of code that are used for unit testing or temporary output.&lt;br &gt; show (word elev1 \" \" elev2 \" \" elevation)"
+  },
+  {
+    "objectID": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting---caveats",
+    "href": "Implementing_and_Testing_an_ABM_Slides.html#code-commenting---caveats",
+    "title": "Implementing and Testing an Agent-Based Model",
+    "section": "Code Commenting - Caveats",
+    "text": "Code Commenting - Caveats\nThe point is to make your code readable and understandable, so some caveats:\n\nThere is such a thing as too much commenting - try and make your code unobfuscated (e.g. if there are multiple ways to accomplish something, choose the readable over the elegant and short)\nUse tabs and blank lines to show code organization."
+  }
+]
